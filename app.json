@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "CloudBox",
+    "slug": "cloudbox",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Choose photos to upload to your gallery."
+      }
+    },
+    "android": {
+      "permissions": ["READ_EXTERNAL_STORAGE"]
+    },
+    "plugins": ["expo-document-picker", "expo-image-picker"]
+  }
+}
